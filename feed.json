@@ -1,0 +1,119 @@
+{
+ "site": "https://luckyislandstudio.github.io/lis-journal/",
+ "posts": [
+  {
+   "id": "post-20261230-004103",
+   "title": "#01『おもちゃ箱みたいなホームページ』",
+   "url": "https://luckyislandstudio.github.io/lis-journal/post-20261230-004103.html",
+   "date": "2026-12-30",
+   "intro": "▪️『CREATOR's CAFE PARUPUNTE』",
+   "magazine": "making",
+   "series": "",
+   "tags": [],
+   "image": ""
+  },
+  {
+   "id": "post-20261229-174308",
+   "title": "LIS JOURNAL ― 小さな編集室ができるまで",
+   "url": "https://luckyislandstudio.github.io/lis-journal/post-20261229-174308.html",
+   "date": "2026-12-29",
+   "intro": "作品をつくる時間と、その作品を誰かに届ける時間。どちらも、LUCKY ISLAND STUDIOが大切にしている創作活動の一部です。",
+   "magazine": "making",
+   "series": "",
+   "tags": [
+    "LIS_JOURNAL",
+    "LIS_BLOG_STUDIO",
+    "アプリ開発",
+    "クリエイティブ"
+   ],
+   "image": "https://luckyislandstudio.github.io/lis-journal/img/post-20261229-174308-c29d487b.webp"
+  },
+  {
+   "id": "post-20261229-205615",
+   "title": "#01『突然のお客様』",
+   "url": "https://luckyislandstudio.github.io/lis-journal/post-20261229-205615.html",
+   "date": "2026-12-29",
+   "intro": "「その話が残っているなら、残った理由があります。」 ある日、一冊の古い手帳を携えた女性が、PARUPUNTEを訪ねてきました。 彼女の名前は、KAEDE。",
+   "magazine": "aizu",
+   "series": "aizu",
+   "tags": [],
+   "image": "https://luckyislandstudio.github.io/lis-journal/img/post-20261229-205615-4e2eecba.webp"
+  },
+  {
+   "id": "post-20261229-213135",
+   "title": "#02 『鶴ヶ城に到着！』",
+   "url": "https://luckyislandstudio.github.io/lis-journal/post-20261229-213135.html",
+   "date": "2026-12-29",
+   "intro": "鶴ヶ城の屋根が赤い理由、知っていますか？ 会津の記憶を探す旅に出たKAEDEとY0SH1T3RU。",
+   "magazine": "aizu",
+   "series": "aizu",
+   "tags": [],
+   "image": "https://luckyislandstudio.github.io/lis-journal/img/post-20261229-213135-28c7ece3.webp"
+  },
+  {
+   "id": "post-20261229-230544",
+   "title": "#04『戦火の中でも、時を告げた』",
+   "url": "https://luckyislandstudio.github.io/lis-journal/post-20261229-230544.html",
+   "date": "2026-11-08",
+   "intro": "― 激動の時代に、自らの役目を果たし続けた人々 ― 福島県会津若松市、鶴ヶ城。 白い天守閣と赤瓦の美しい屋根。",
+   "magazine": "aizu",
+   "series": "aizu",
+   "tags": [],
+   "image": "https://luckyislandstudio.github.io/lis-journal/img/post-20261229-230544-48a26042.webp"
+  },
+  {
+   "id": "post-20261230-203625",
+   "title": "#05『幻の七層天守！昔の鶴ヶ城はもっと高かった!?』",
+   "url": "https://luckyislandstudio.github.io/lis-journal/post-20261230-203625.html",
+   "date": "2026-11-08",
+   "intro": "福島県会津若松市のシンボル、鶴ヶ城。 美しい赤瓦と白壁の天守閣は、会津を代表する風景の一つです。",
+   "magazine": "aizu",
+   "series": "aizu",
+   "tags": [],
+   "image": "https://luckyislandstudio.github.io/lis-journal/img/post-20261230-203625-17a38c47.webp"
+  },
+  {
+   "id": "post-20261229-214825",
+   "title": "#03『屋根の上を見て下さい！』",
+   "url": "https://luckyislandstudio.github.io/lis-journal/post-20261229-214825.html",
+   "date": "2026-11-07",
+   "intro": "鶴ヶ城のシャチホコの目には、ダイヤモンドが入っている!? 赤瓦に隠された歴史を知ったKAEDEとY0SH1T3RU。",
+   "magazine": "aizu",
+   "series": "aizu",
+   "tags": [],
+   "image": "https://luckyislandstudio.github.io/lis-journal/img/post-20261229-214825-99b13195.webp"
+  }
+ ],
+ "places": [
+  {
+   "id": "kaede",
+   "name": "KAEDE民俗学研究所",
+   "url": "https://luckyislandstudio.github.io/lis-journal/place-kaede.html",
+   "posts": [
+    "post-20261229-205615",
+    "post-20261229-213135",
+    "post-20261229-230544",
+    "post-20261230-203625",
+    "post-20261229-214825"
+   ]
+  },
+  {
+   "id": "parupunte",
+   "name": "PARUPUNTE!!",
+   "url": "https://luckyislandstudio.github.io/lis-journal/place-parupunte.html",
+   "posts": []
+  },
+  {
+   "id": "music",
+   "name": "LIS MUSIC STATION",
+   "url": "https://luckyislandstudio.github.io/lis-journal/place-music.html",
+   "posts": []
+  },
+  {
+   "id": "station",
+   "name": "写真ギャラリー",
+   "url": "https://luckyislandstudio.github.io/lis-journal/place-station.html",
+   "posts": []
+  }
+ ]
+}
